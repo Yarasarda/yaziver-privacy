@@ -1,0 +1,60 @@
+---
+title: Yazıver / Jotslot Gizlilik Politikası
+lang: tr
+---
+
+# Yazıver / Jotslot Gizlilik Politikası
+
+Son güncelleme: 1 Aralık 2026
+
+<!-- Yayından önce: GitHub üzerinden: https://github.com/Yarasarda/yaziver-privacy/issues yerine Play Console'daki geliştirici e-postasını yaz. -->
+
+## Türkçe
+
+Yazıver bir planlayıcı ve ajandadır. Hesap açtırmaz, sunucusu yoktur. Yazdığın görevler, planlar ve ayarlar yalnız telefonunda saklanır. Geliştirici bu verileri görmez, toplamaz, satmaz ve kimseyle paylaşmaz.
+
+**Cihazında saklananlar:** görevler, hedefler, planlar, hatırlatma ayarları, müsait saatler ve uygulama ayarları. Bunları Ayarlar > Veri > Tüm verileri sil ile ya da uygulamayı kaldırarak silebilirsin.
+
+**İzinler ve nedenleri:**
+- **Takvim (okuma/yazma):** Seçtiğin takvimlerdeki etkinlikleri dolu saat olarak göstermek ve istersen planını cihaz takvimine yazmak için. Takvim verisi cihazdan çıkmaz.
+- **Bildirimler ve tam zamanlı alarm:** Görev hatırlatmalarını zamanında göstermek için. Telefon yeniden başladığında hatırlatmalar yeniden kurulur.
+- **İnternet ve ağ durumu:** Yalnız isteğe bağlı yerel yapay zekâ modelini (Gemma) indirmek için. Model Hugging Face'ten (huggingface.co) indirilir; indirme sırasında Hugging Face bağlantı bilgilerini (IP adresi gibi) kendi politikasına göre görebilir. Yazdıkların modele telefonda verilir, internete gönderilmez.
+
+**Metin tanıma (OCR):** Taranmış PDF'den görev çıkarırken Google ML Kit metin tanıma telefonda çalışır; sayfa görüntüsü cihazdan çıkmaz. ML Kit, Google'a hizmetin kullanımıyla ilgili anonim ölçümler gönderebilir (Google ML Kit koşulları geçerlidir).
+
+**Yedekleme:** Planların Android'in kendi yedeklemesine (Google hesabındaki cihaz yedeği) dahildir; bu yedek senin Google hesabında, Google'ın koşullarıyla saklanır. Kapatmak için telefonun yedekleme ayarlarını kullanabilirsin.
+
+**Satın alma:** Uygulama içi satın alma açıldığında ödemeler Google Play üzerinden yapılır. Ödeme bilgilerin geliştiriciye ulaşmaz.
+
+**Reklam ve takip:** Yok. Analitik, reklam ya da çökme raporlama aracı kullanılmaz.
+
+**Çocuklar:** Uygulama çocuklardan bilerek veri toplamaz; zaten hiçbir kullanıcıdan veri toplamaz.
+
+**Değişiklikler:** Bu politika değişirse bu sayfa ve tarih güncellenir.
+
+**İletişim:** GitHub üzerinden: https://github.com/Yarasarda/yaziver-privacy/issues
+
+## English
+
+Jotslot (Yazıver in Turkish) is a planner and agenda. It has no accounts and no server. Your tasks, plans and settings are stored only on your phone. The developer does not see, collect, sell or share them.
+
+**Stored on your device:** tasks, goals, plans, reminder settings, free time and app settings. Delete them with Settings > Data > Delete all data, or by uninstalling the app.
+
+**Permissions and why:**
+- **Calendar (read/write):** to show events from calendars you choose as busy time and, if you turn it on, to write your plan to the device calendar. Calendar data stays on the device.
+- **Notifications and exact alarms:** to deliver task reminders on time. Reminders are restored after a reboot.
+- **Internet and network state:** only to download the optional on-device AI model (Gemma) from Hugging Face (huggingface.co). Hugging Face may see connection details such as your IP address under its own policy. What you type is processed on the phone and never sent over the internet.
+
+**Text recognition (OCR):** when importing tasks from a scanned PDF, Google ML Kit text recognition runs on the device; page images do not leave it. ML Kit may send anonymous usage metrics to Google (Google ML Kit terms apply).
+
+**Backup:** your plans are included in Android's own backup (device backup in your Google account), stored under Google's terms. You can turn it off in your phone's backup settings.
+
+**Purchases:** when in-app purchases are enabled, payments go through Google Play. Payment details never reach the developer.
+
+**Ads and tracking:** none. No analytics, advertising or crash-reporting SDKs.
+
+**Children:** the app does not knowingly collect data from children; it collects no data from anyone.
+
+**Changes:** if this policy changes, this page and its date are updated.
+
+**Contact:** via GitHub: https://github.com/Yarasarda/yaziver-privacy/issues
