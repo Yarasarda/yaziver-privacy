@@ -7,7 +7,6 @@ lang: tr
 
 Son güncelleme: 1 Aralık 2026
 
-<!-- Yayından önce: GitHub üzerinden: https://github.com/Yarasarda/yaziver-privacy/issues yerine Play Console'daki geliştirici e-postasını yaz. -->
 
 ## Türkçe
 
