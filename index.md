@@ -5,7 +5,7 @@ lang: tr
 
 # Yazıver / Jotslot Gizlilik Politikası
 
-Son güncelleme: 1 Aralık 2026
+Son güncelleme: 2 Aralık 2026
 
 
 ## Türkçe
@@ -19,15 +19,15 @@ Yazıver bir planlayıcı ve ajandadır. Hesap açtırmaz, sunucusu yoktur. Yazd
 - **Bildirimler ve tam zamanlı alarm:** Görev hatırlatmalarını zamanında göstermek için. Telefon yeniden başladığında hatırlatmalar yeniden kurulur.
 - **İnternet ve ağ durumu:** Yalnız isteğe bağlı yerel yapay zekâ modelini (Gemma) indirmek için. Model Hugging Face'ten (huggingface.co) indirilir; indirme sırasında Hugging Face bağlantı bilgilerini (IP adresi gibi) kendi politikasına göre görebilir. Yazdıkların modele telefonda verilir, internete gönderilmez.
 
-**Metin tanıma (OCR):** Taranmış PDF'den görev çıkarırken Google ML Kit metin tanıma telefonda çalışır; sayfa görüntüsü cihazdan çıkmaz. ML Kit, Google'a hizmetin kullanımıyla ilgili anonim ölçümler gönderebilir (Google ML Kit koşulları geçerlidir).
+**Metin tanıma (OCR):** Taranmış PDF'den görev çıkarırken Google ML Kit metin tanıma telefonda çalışır; sayfa görüntüsü cihazdan çıkmaz. ML Kit, hizmeti izlemek için Google'a teknik ölçümler gönderir: cihaz bilgisi (üretici, model, Android sürümü), kuruluma özel bir kimlik ve teşhis verileri (gecikme, hata kodları gibi). Yazdıkların ve sayfa içerikleri gönderilmez; Google bu verileri üçüncü taraflarla paylaşmaz (Google ML Kit koşulları geçerlidir).
 
 **Yedekleme:** Planların Android'in kendi yedeklemesine (Google hesabındaki cihaz yedeği) dahildir; bu yedek senin Google hesabında, Google'ın koşullarıyla saklanır. Kapatmak için telefonun yedekleme ayarlarını kullanabilirsin.
 
 **Satın alma:** Uygulama içi satın alma açıldığında ödemeler Google Play üzerinden yapılır. Ödeme bilgilerin geliştiriciye ulaşmaz.
 
-**Reklam ve takip:** Yok. Analitik, reklam ya da çökme raporlama aracı kullanılmaz.
+**Reklam ve takip:** Yok. Geliştiricinin eklediği bir analitik, reklam ya da çökme raporlama aracı yoktur; tek istisna yukarıdaki ML Kit ölçümleridir.
 
-**Çocuklar:** Uygulama çocuklardan bilerek veri toplamaz; zaten hiçbir kullanıcıdan veri toplamaz.
+**Çocuklar:** Uygulama 16 yaş ve üstü için tasarlandı ve çocuklardan bilerek veri toplamaz. Geliştirici hiçbir kullanıcıdan kişisel veri toplamaz.
 
 **Değişiklikler:** Bu politika değişirse bu sayfa ve tarih güncellenir.
 
@@ -44,15 +44,15 @@ Jotslot (Yazıver in Turkish) is a planner and agenda. It has no accounts and no
 - **Notifications and exact alarms:** to deliver task reminders on time. Reminders are restored after a reboot.
 - **Internet and network state:** only to download the optional on-device AI model (Gemma) from Hugging Face (huggingface.co). Hugging Face may see connection details such as your IP address under its own policy. What you type is processed on the phone and never sent over the internet.
 
-**Text recognition (OCR):** when importing tasks from a scanned PDF, Google ML Kit text recognition runs on the device; page images do not leave it. ML Kit may send anonymous usage metrics to Google (Google ML Kit terms apply).
+**Text recognition (OCR):** when importing tasks from a scanned PDF, Google ML Kit text recognition runs on the device; page images do not leave it. ML Kit sends technical metrics to Google to monitor the service: device information (manufacturer, model, Android version), a per-installation identifier and diagnostics (such as latency and error codes). What you type and page contents are not sent; Google does not share this data with third parties (Google ML Kit terms apply).
 
 **Backup:** your plans are included in Android's own backup (device backup in your Google account), stored under Google's terms. You can turn it off in your phone's backup settings.
 
 **Purchases:** when in-app purchases are enabled, payments go through Google Play. Payment details never reach the developer.
 
-**Ads and tracking:** none. No analytics, advertising or crash-reporting SDKs.
+**Ads and tracking:** none. The developer adds no analytics, advertising or crash-reporting SDKs; the only exception is the ML Kit metrics above.
 
-**Children:** the app does not knowingly collect data from children; it collects no data from anyone.
+**Children:** the app is designed for ages 16 and up and does not knowingly collect data from children. The developer collects no personal data from anyone.
 
 **Changes:** if this policy changes, this page and its date are updated.
 
